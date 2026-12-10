@@ -1,0 +1,401 @@
+[
+  {
+    "profile": "Ara Medium 84 Adjustable Round Trimless",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Round",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Square Trimless",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Square",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Round Trimless",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Round",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Square Trimless",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Ara Medium 84",
+      "Ara Medium"
+    ]
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Square",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Ara small 59- Adjustable Round Trim",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Ara small 59",
+      "Ara small",
+      "Ara 59"
+    ]
+  },
+  {
+    "profile": "Ara small 59 Fixed Round Trim",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140
+  },
+  {
+    "profile": "Carina Large 115 IP65",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Carina Large 115",
+      "Carina Large",
+      "Carina 115"
+    ]
+  },
+  {
+    "profile": "Carina Small 86 IP65",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Carina Small 86",
+      "Carina Small",
+      "Carina 86"
+    ]
+  },
+  {
+    "profile": "Indus 155",
+    "lMm": 160,
+    "wMm": 160,
+    "hMm": 140,
+    "aliases": [
+      "Indus"
+    ]
+  },
+  {
+    "profile": "Leo 99",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Leo"
+    ]
+  },
+  {
+    "profile": "Lupus BeamSpot 114",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 410
+  },
+  {
+    "profile": "Lupus BeamSpot 228",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 410
+  },
+  {
+    "profile": "Lupus GlowLine 300",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 410
+  },
+  {
+    "profile": "Lupus GlowLine 600",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 670
+  },
+  {
+    "profile": "Lupus GlowLine 900",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 970
+  },
+  {
+    "profile": "Nova Large 91 Track",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Nova Large 92",
+      "Nova Large"
+    ]
+  },
+  {
+    "profile": "Nova Medium 62 Surface",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Medium 62 Suspended",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Medium 62 Track",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120,
+    "aliases": [
+      "Nova Medium 61",
+      "Nova Medium"
+    ]
+  },
+  {
+    "profile": "Nova Micro 35 Track Pendent",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 410
+  },
+  {
+    "profile": "Nova Micro 35 Track",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Midi 55 Track",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Mini 45 Track Pendent",
+    "lMm": 65,
+    "wMm": 65,
+    "hMm": 410
+  },
+  {
+    "profile": "Nova Mini 45 Track",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Small 50 Track",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Nova Small 50 Surface",
+    "lMm": 160,
+    "wMm": 160,
+    "hMm": 140
+  },
+  {
+    "profile": "Nova Small 50 Suspended",
+    "lMm": 160,
+    "wMm": 160,
+    "hMm": 140
+  },
+  {
+    "profile": "Nova Small 50",
+    "lMm": 160,
+    "wMm": 160,
+    "hMm": 140,
+    "aliases": [
+      "Nova Small 49",
+      "Nova Small"
+    ]
+  },
+  {
+    "profile": "Pyxis 110",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Pyxis"
+    ]
+  },
+  {
+    "profile": "Ara Cylinder 84 Surface",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120,
+    "aliases": [
+      "Ara Cylinder 84"
+    ]
+  },
+  {
+    "profile": "Ara Cylinder 84 Suspended",
+    "lMm": 100,
+    "wMm": 230,
+    "hMm": 120
+  },
+  {
+    "profile": "Moonfull 107",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140
+  },
+  {
+    "profile": "Moonfull 159",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Orion 92 Surface",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Orion 92 Surafce",
+      "Orion 92"
+    ]
+  },
+  {
+    "profile": "Orion 137 Surface",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Orion 137"
+    ]
+  },
+  {
+    "profile": "Orion 196 Surface",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Orion 196"
+    ]
+  },
+  {
+    "profile": "Tincan 114 Rod Suspended",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Tincan 114 Surface",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203
+  },
+  {
+    "profile": "Tincan 114 Suspended",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Tincan 114",
+      "Tincan"
+    ]
+  },
+  {
+    "profile": "DL-00001",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "DL00001",
+      "DL-01",
+      "DL01"
+    ]
+  },
+  {
+    "profile": "DL-00002",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "DL00002",
+      "DL-02",
+      "DL02",
+      "Scorpius"
+    ]
+  },
+  {
+    "profile": "DL-00003",
+    "lMm": 160,
+    "wMm": 160,
+    "hMm": 140,
+    "aliases": [
+      "DL00003",
+      "DL-03",
+      "DL03"
+    ]
+  },
+  {
+    "profile": "DL-00004",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "DL00004",
+      "DL-04",
+      "DL04"
+    ]
+  },
+  {
+    "profile": "Pavo 80 IP65",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Pavo 80"
+    ]
+  },
+  {
+    "profile": "Theta",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140,
+    "aliases": [
+      "Theta 60"
+    ]
+  },
+  {
+    "profile": "Theta Twin",
+    "lMm": 203,
+    "wMm": 203,
+    "hMm": 203,
+    "aliases": [
+      "Pegasus Twin"
+    ]
+  },
+  {
+    "profile": "Pegasus",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140
+  },
+  {
+    "profile": "Perseus",
+    "lMm": 120,
+    "wMm": 120,
+    "hMm": 140
+  }
+]

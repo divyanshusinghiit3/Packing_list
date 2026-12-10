@@ -1,0 +1,184 @@
+{
+  "fieldLabels": {
+    "productCode": [
+      "DRW NO. - Product Code",
+      "DRW NO.",
+      "Product Code",
+      "Drawing No.",
+      "Drg No."
+    ],
+    "qty": [
+      "Qty:",
+      "Qty",
+      "Quantity:",
+      "Quantity",
+      "Nos:",
+      "Nos"
+    ],
+    "type": [
+      "Type:",
+      "Type",
+      "Fixture Type:",
+      "Fixture Type"
+    ],
+    "productName": [
+      "Product Name:",
+      "Product Name"
+    ],
+    "client": [
+      "Job/Client Name:",
+      "Job/Client Name",
+      "Client / Job:",
+      "Client/Job:",
+      "Client / Project:",
+      "Client/Project:",
+      "Client Name:",
+      "Client:",
+      "Client",
+      "Customer:",
+      "Customer",
+      "Project Name:",
+      "Project:",
+      "Project",
+      "Job Name:"
+    ],
+    "leadCode": [
+      "Lead Code:",
+      "Lead Code",
+      "Lead No:",
+      "Lead No.",
+      "Lead:",
+      "LEAD CODE",
+      "Lead #"
+    ],
+    "rev": [
+      "Rev:",
+      "Rev.",
+      "Rev",
+      "Revision:",
+      "Revision",
+      "REV NO.",
+      "REV NO",
+      "REV."
+    ],
+    "date": [
+      "Date:",
+      "Date"
+    ],
+    "shipInSections": [
+      "Ship in Sections:",
+      "Ship in Sections",
+      "Ship In Sections:",
+      "Ship In Sections",
+      "Ship in Section:",
+      "Ship in Section",
+      "Ship Sections:",
+      "Ship Sections",
+      "No. of Sections:",
+      "No. of Sections",
+      "No of Sections:",
+      "No of Sections",
+      "Sections:",
+      "Total Sections:"
+    ],
+    "overallLength": [
+      "Overall Length",
+      "Overall Fixture Length",
+      "Total Length",
+      "Overall length",
+      "Overall Width",
+      "Overall width",
+      "Overall"
+    ],
+    "rcpLength": [
+      "RCP Length",
+      "RCP length"
+    ],
+    "mounting": [
+      "Mounting:",
+      "Mounting"
+    ],
+    "finish": [
+      "Finish:",
+      "Finish"
+    ],
+    "diffuser": [
+      "Diffuser / Lens :",
+      "Diffuser / Lens",
+      "Diffuser:",
+      "Lens:"
+    ],
+    "endCap": [
+      "End Cap",
+      "End cap",
+      "N End Cap"
+    ],
+    "ceilingCutting": [
+      "Ceiling Cutting Length",
+      "Ceiling Cutting Width"
+    ],
+    "jobCard": [
+      "Job Card No:",
+      "Job Card No.",
+      "Job Card:",
+      "Job Card",
+      "Job card:",
+      "JC No:",
+      "JC:",
+      "Work Order:",
+      "WO:",
+      "Job No:",
+      "Job No."
+    ]
+  },
+  "sectionPrefixes": [
+    "EC",
+    "S",
+    "Extrusion cut",
+    "Extrusion Cut"
+  ],
+  "ignoredDimensionLabels": [
+    "cutting length",
+    "cutting width",
+    "ceiling cutting",
+    "TYP",
+    "SP",
+    "SO",
+    "PF",
+    "KH",
+    "HC",
+    "DC",
+    "LC",
+    "Heatsink",
+    "Diffuser",
+    "Lid",
+    "detail",
+    "Dia",
+    "profile",
+    "hole",
+    "Powerfeed",
+    "Gypsum",
+    "Mount"
+  ],
+  "ringLabels": {
+    "outerDiameter": [
+      "Outer Diameter",
+      "OD",
+      "Outer Dia",
+      "External Dia"
+    ],
+    "innerDiameter": [
+      "Inner Diameter",
+      "ID",
+      "Inner Dia",
+      "Internal Dia"
+    ],
+    "arc": [
+      "Arc",
+      "ARC",
+      "Arc Length",
+      "Chord"
+    ]
+  }
+}
+

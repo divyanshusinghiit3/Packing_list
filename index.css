@@ -1,0 +1,1625 @@
+@import "tailwindcss";
+
+/* ── Bundled fonts (offline) ─────────────────────────────────── */
+@import "@fontsource-variable/jetbrains-mono";
+
+/* ── Design tokens as CSS custom properties ──────────────────── */
+:root {
+  /* 1. Unified Theme Tokens */
+  --bg-page: #F3F5F7;
+  --bg-surface: #FFFFFF;
+  --bg-surface-2: #E2E8F0;
+  --border: #CBD5E1;
+  --border-strong: #64748B;
+
+  --text: #1E293B;
+  --text-muted: #475569;
+
+  --primary: #0B7A5C;
+  --on-primary: #FFFFFF;
+
+  --success: #0B7A5C;
+  --warning: #B45309;
+  --danger: #B42318;
+
+  --tint-primary: #E7F3EF;
+  --tint-surface-2: #F1F5F9;
+  --tint-success: #E7F3EF;
+  --tint-warning: #FEF3C7;
+  --tint-danger: #FEE2E2;
+
+  /* Aliases */
+  --bg-base: var(--bg-page);
+  --bg-muted: var(--bg-surface-2);
+  --bg-subtle: var(--bg-surface-2);
+  --bg-elevated: var(--bg-surface);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --text-tertiary: var(--text-muted);
+  --text-inverse: var(--on-primary);
+  --accent: var(--primary);
+  --accent-light: var(--tint-primary);
+  --accent-muted: var(--tint-primary);
+  --error: var(--danger);
+  --error-bg: var(--tint-danger);
+  --success-bg: var(--tint-success);
+  --warning-bg: var(--tint-warning);
+
+  /* Drag & drop */
+  --drop-target: rgba(11, 122, 92, 0.08);
+  --drop-target-active: rgba(11, 122, 92, 0.16);
+  --drop-target-border: #0B7A5C;
+
+  /* Misc */
+  --disabled: #CBD5E1;
+  --overlay: rgba(15, 23, 42, 0.5);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Shadows (subtle only) */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Transitions */
+  --transition-fast: 120ms ease-out;
+  --transition-normal: 200ms ease-out;
+
+  /* Layout */
+  --topbar-height: 52px;
+  --boxes-panel-width: 360px;
+  --drop-zone-height: 64px;
+}
+
+/* ── Dark mode ───────────────────────────────────────────────── */
+.dark {
+  --bg-page: #090D16;
+  --bg-surface: #111724;
+  --bg-surface-2: #1A2234;
+  --border: #2A384E;
+  --border-strong: #64748B;
+
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+
+  --primary: #0B7A5C;
+  --on-primary: #FFFFFF;
+
+  --success: #34D399;
+  --warning: #FBBF24;
+  --danger: #F87171;
+
+  --tint-primary: rgba(11, 122, 92, 0.25);
+  --tint-surface-2: rgba(255, 255, 255, 0.06);
+  --tint-success: rgba(52, 211, 153, 0.16);
+  --tint-warning: rgba(251, 191, 36, 0.16);
+  --tint-danger: rgba(248, 113, 113, 0.16);
+
+  /* Aliases */
+  --bg-base: var(--bg-page);
+  --bg-muted: var(--bg-surface-2);
+  --bg-subtle: var(--bg-surface-2);
+  --bg-elevated: var(--bg-surface);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --text-tertiary: var(--text-muted);
+  --text-inverse: var(--on-primary);
+  --accent: var(--primary);
+  --accent-light: var(--tint-primary);
+  --accent-muted: var(--tint-primary);
+  --error: var(--danger);
+  --error-bg: var(--tint-danger);
+  --success-bg: var(--tint-success);
+  --warning-bg: var(--tint-warning);
+
+  --drop-target: rgba(11, 122, 92, 0.15);
+  --drop-target-active: rgba(11, 122, 92, 0.25);
+
+  --disabled: #2A384E;
+  --overlay: rgba(0, 0, 0, 0.7);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Base styles ─────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* Root 16px, all sizes in rem */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 0.9375rem; /* 15px body */
+  color: var(--text);
+  background-color: var(--bg-page);
+  line-height: 1.5;
+}
+
+table, td, th {
+  font-size: 0.9375rem; /* 15px table cells */
+}
+
+/* ── Semantic Token Utility Classes ──────────────────────────── */
+.bg-page { background-color: var(--bg-page) !important; }
+.bg-surface { background-color: var(--bg-surface) !important; }
+.bg-surface-2 { background-color: var(--bg-surface-2) !important; }
+.bg-tint-primary { background-color: var(--tint-primary) !important; }
+.bg-tint-surface-2 { background-color: var(--tint-surface-2) !important; }
+.bg-tint-success { background-color: var(--tint-success) !important; }
+.bg-tint-warning { background-color: var(--tint-warning) !important; }
+.bg-tint-danger { background-color: var(--tint-danger) !important; }
+.bg-primary-token { background-color: var(--primary) !important; color: var(--on-primary) !important; }
+.bg-success-token { background-color: var(--success) !important; }
+.bg-warning-token { background-color: var(--warning) !important; }
+.bg-danger-token { background-color: var(--danger) !important; }
+
+.text-main { color: var(--text) !important; }
+.text-muted { color: var(--text-muted) !important; }
+.text-on-primary { color: var(--on-primary) !important; }
+.text-primary-token { color: var(--primary) !important; }
+.text-success-token { color: var(--success) !important; }
+.text-warning-token { color: var(--warning) !important; }
+.text-danger-token { color: var(--danger) !important; }
+
+.border-token { border-color: var(--border) !important; }
+.border-token-strong { border-color: var(--border-strong) !important; }
+.border-primary-token { border-color: var(--primary) !important; }
+
+/* ── Typography & Sizing Rules ──────────────────────────────── */
+.input-base {
+  font-size: 0.9375rem !important; /* 15px */
+  height: 38px !important;
+  min-height: 38px !important;
+  padding: 0 0.625rem !important;
+  background-color: var(--bg-surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 0.375rem !important;
+  outline: none !important;
+  transition: border-color 0.15s ease !important;
+}
+.input-base:focus {
+  border-color: var(--primary) !important;
+}
+
+.btn-base {
+  font-size: 0.875rem !important; /* 14-15px */
+  min-height: 36px !important;
+  padding: 0.375rem 0.75rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.375rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.15s ease !important;
+}
+
+.col-header {
+  font-size: 0.78125rem !important; /* 12.5px */
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+}
+
+.key-value {
+  font-size: 1.0625rem !important; /* 17px */
+  font-weight: 700 !important;
+}
+
+.section-title {
+  font-size: 1.0625rem !important; /* 17px */
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+}
+
+.chip-badge {
+  font-size: 0.8125rem !important; /* 13px minimum */
+}
+
+.card-container {
+  padding: 16px !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 0.5rem !important;
+  background-color: var(--bg-surface) !important;
+  color: var(--text) !important;
+  box-shadow: var(--shadow-card) !important;
+}
+
+
+
+/* ── Focus states ────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Scrollbar (subtle) ──────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #2a384e;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3d506e;
+}
+
+/* ── Hide native number arrows for fashionable sleek numeric inputs ─ */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* ── Utility classes ─────────────────────────────────────────── */
+.font-mono {
+  font-family: var(--font-mono) !important;
+}
+
+.text-drawing-no {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.qty-badge {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 4px 10px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+}
+
+.qty-badge--remaining {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.qty-badge--packed {
+  background-color: var(--accent-light);
+  color: var(--accent);
+}
+
+.qty-badge--complete {
+  background-color: var(--success-bg);
+  color: var(--success);
+}
+
+.qty-badge--zero {
+  background-color: var(--bg-muted);
+  color: var(--disabled);
+}
+
+/* ── Drop zone ───────────────────────────────────────────────── */
+.drop-zone {
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-fast),
+              background-color var(--transition-fast);
+  cursor: pointer;
+}
+
+.drop-zone:hover {
+  border-color: var(--accent);
+  background-color: var(--drop-target);
+}
+
+.drop-zone--dragover {
+  border-color: var(--drop-target-border);
+  background-color: var(--drop-target-active);
+  border-style: solid;
+}
+
+/* ── Card ────────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition-fast),
+              box-shadow var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+}
+
+.card--selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+/* ── Button variants ─────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: 1px solid transparent;
+  min-height: 36px;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background-color: var(--accent);
+  color: var(--text-inverse);
+  border-color: var(--accent);
+}
+.btn--primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.btn--secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+.btn--secondary:hover:not(:disabled) {
+  background-color: var(--bg-muted);
+  border-color: var(--border-strong);
+}
+
+.btn--ghost {
+  background-color: transparent;
+  color: var(--text-secondary);
+}
+.btn--ghost:hover:not(:disabled) {
+  background-color: var(--bg-muted);
+  color: var(--text-primary);
+}
+
+.btn--danger {
+  background-color: transparent;
+  color: var(--error);
+  border-color: transparent;
+}
+.btn--danger:hover:not(:disabled) {
+  background-color: var(--error-bg);
+}
+
+.btn--sm {
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  min-height: 28px;
+}
+
+.btn--icon {
+  padding: 4px;
+  min-height: 28px;
+  min-width: 28px;
+}
+
+/* ── Input ───────────────────────────────────────────────────── */
+.input {
+  width: 100%;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  transition: border-color var(--transition-fast);
+  min-height: 36px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-focus-ring);
+}
+
+.input--error {
+  border-color: var(--error);
+}
+
+.input--mono {
+  font-family: var(--font-mono);
+}
+
+/* ── Tag ─────────────────────────────────────────────────────── */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.tag--accent {
+  background-color: var(--accent-light);
+  color: var(--accent);
+  border-color: transparent;
+}
+
+.tag--warning {
+  background-color: var(--warning-bg);
+  color: var(--warning);
+  border-color: transparent;
+}
+
+.tag--error {
+  background-color: var(--error-bg);
+  color: var(--error);
+  border-color: transparent;
+}
+
+.tag--success {
+  background-color: var(--success-bg);
+  color: var(--success);
+  border-color: transparent;
+}
+
+/* ── Progress bar ────────────────────────────────────────────── */
+.progress-bar {
+  width: 100%;
+  height: 3px;
+  background-color: var(--bg-subtle);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background-color: var(--accent);
+  border-radius: 2px;
+  transition: width var(--transition-normal);
+}
+
+.progress-bar__fill--complete {
+  background-color: var(--success);
+}
+
+/* ── Unparsed field highlight ────────────────────────────────── */
+.field--unparsed {
+  background-color: var(--warning-bg);
+  border-color: var(--warning);
+}
+
+/* ── Cell chip (draggable section) ───────────────────────────── */
+.cell-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  cursor: grab;
+  transition: all var(--transition-fast);
+  min-height: 36px;
+  user-select: none;
+}
+
+.cell-chip:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-light);
+}
+
+.cell-chip--packed {
+  opacity: 0.4;
+  cursor: default;
+  background-color: var(--bg-muted);
+  border-color: var(--border);
+}
+
+.cell-chip--packed:hover {
+  border-color: var(--border);
+  background-color: var(--bg-muted);
+}
+
+.cell-chip--selected {
+  border-color: var(--accent);
+  background-color: var(--accent-light);
+  box-shadow: 0 0 0 2px var(--accent-focus-ring);
+}
+
+.cell-chip--dragging {
+  opacity: 0.3;
+}
+
+/* ── Box card ────────────────────────────────────────────────── */
+.box-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: all var(--transition-fast);
+}
+
+.box-card--drop-target {
+  border-color: var(--accent);
+  background: var(--drop-target);
+  box-shadow: 0 0 0 2px var(--accent-muted);
+}
+
+/* ── Box line ────────────────────────────────────────────────── */
+.box-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  transition: all var(--transition-fast);
+  min-height: 36px;
+}
+
+.box-line:hover {
+  border-color: var(--border-strong);
+}
+
+/* ── Modal/Dialog ────────────────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-elevated);
+}
+
+/* ── Stepper ─────────────────────────────────────────────────── */
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.stepper__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--bg-surface);
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  font-size: 1rem;
+  font-family: var(--font-mono);
+}
+
+.stepper__btn:hover:not(:disabled) {
+  background: var(--bg-muted);
+  color: var(--text-primary);
+}
+
+.stepper__btn:disabled {
+  color: var(--disabled);
+  cursor: not-allowed;
+}
+
+.stepper__value {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.875rem;
+  min-width: 32px;
+  text-align: center;
+  padding: 0 4px;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Layout ──────────────────────────────────────────────────── */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.drawings-panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  max-height: calc(100vh - var(--topbar-height) - var(--drop-zone-height));
+}
+
+.boxes-panel {
+  width: var(--boxes-panel-width);
+  border-left: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 16px;
+  max-height: calc(100vh - var(--topbar-height) - var(--drop-zone-height));
+  background: var(--bg-muted);
+  flex-shrink: 0;
+}
+
+/* ── Top bar ─────────────────────────────────────────────────── */
+.topbar {
+  height: var(--topbar-height);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+}
+
+/* ── Drop zone bar ───────────────────────────────────────────── */
+.drop-zone-bar {
+  height: var(--drop-zone-height);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-base);
+  padding: 0 20px;
+  transition: all var(--transition-fast);
+}
+
+.drop-zone-bar:hover {
+  background: var(--drop-target);
+}
+
+.drop-zone-bar--dragover {
+  background: var(--drop-target-active);
+  border-bottom-color: var(--accent);
+}
+
+/* ── Empty state ─────────────────────────────────────────────── */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
+.empty-state__text {
+  font-size: 0.875rem;
+  margin-top: 12px;
+}
+
+/* ── Warning banner ──────────────────────────────────────────── */
+.warning-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  font-size: 0.8125rem;
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 1px solid rgba(217, 119, 6, 0.2);
+}
+
+/* ── Section table ───────────────────────────────────────────── */
+.section-table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: 0.8125rem;
+}
+
+.section-table th {
+  text-align: left;
+  padding: 6px 8px;
+  font-weight: 500;
+  color: var(--text-tertiary);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.section-table td.mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+/* ── Confidence indicator ────────────────────────────────────── */
+.confidence-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.confidence-dot--high { background: var(--success); }
+.confidence-dot--medium { background: var(--warning); }
+.confidence-dot--low { background: var(--error); }
+
+/* ── Tablet responsive ───────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .main-content {
+    flex-direction: column;
+  }
+  .drawings-panel {
+    max-height: none;
+  }
+  .boxes-panel {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--border);
+    max-height: none;
+  }
+}
+
+/* ── Print ───────────────────────────────────────────────────── */
+@media print {
+  .topbar,
+  .btn,
+  .stepper,
+  .drop-zone,
+  .drop-zone-bar {
+    display: none !important;
+  }
+  .main-content {
+    display: block;
+  }
+  .drawings-panel,
+  .boxes-panel {
+    max-height: none;
+    padding: 0;
+  }
+}
+
+/* ── Animations ──────────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--transition-normal) both;
+}
+
+.animate-slide-in {
+  animation: slideIn var(--transition-normal) both;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HIGH-FIDELITY LIGHT MODE THEME SYSTEM
+   Provides a crisp, modern, elegant light theme throughout the UI
+   ══════════════════════════════════════════════════════════════════ */
+
+html.light,
+html:not(.dark) {
+  /* Design token variables in light mode */
+  --bg-base: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-muted: #F1F5F9;
+  --bg-subtle: #E2E8F0;
+  --bg-elevated: #FFFFFF;
+
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-tertiary: #64748B;
+
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+}
+
+/* Base page background */
+html.light body,
+html:not(.dark) body {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+}
+
+/* Page canvas and panel backgrounds */
+html.light .bg-\[\#090d16\],
+html:not(.dark) .bg-\[\#090d16\],
+html.light .bg-\[\#06101e\],
+html:not(.dark) .bg-\[\#06101e\],
+html.light .bg-\[\#0c121e\],
+html:not(.dark) .bg-\[\#0c121e\],
+html.light .bg-\[\#0d1420\],
+html:not(.dark) .bg-\[\#0d1420\],
+html.light .bg-\[\#0b101b\],
+html:not(.dark) .bg-\[\#0b101b\],
+html.light .bg-\[\#0c121d\],
+html:not(.dark) .bg-\[\#0c121d\],
+html.light .bg-\[\#0d1422\],
+html:not(.dark) .bg-\[\#0d1422\],
+html.light .bg-\[\#0e1420\],
+html:not(.dark) .bg-\[\#0e1420\],
+html.light .bg-\[\#0e1422\],
+html:not(.dark) .bg-\[\#0e1422\],
+html.light .bg-\[\#0e1625\],
+html:not(.dark) .bg-\[\#0e1625\],
+html.light .bg-\[\#0f1624\],
+html:not(.dark) .bg-\[\#0f1624\] {
+  background-color: #F8FAFC !important;
+}
+
+/* Topbar header */
+html.light header,
+html:not(.dark) header,
+html.light .bg-\[\#0e131f\],
+html:not(.dark) .bg-\[\#0e131f\] {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border-bottom-color: #E2E8F0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Card surfaces, panels, drop zone, empty states */
+html.light .bg-\[\#111724\],
+html:not(.dark) .bg-\[\#111724\],
+html.light .bg-\[\#121927\],
+html:not(.dark) .bg-\[\#121927\],
+html.light .bg-\[\#131a29\],
+html:not(.dark) .bg-\[\#131a29\],
+html.light .bg-\[\#131b2b\],
+html:not(.dark) .bg-\[\#131b2b\],
+html.light .bg-\[\#131d2e\],
+html:not(.dark) .bg-\[\#131d2e\],
+html.light .bg-\[\#141b29\],
+html:not(.dark) .bg-\[\#141b29\],
+html.light .bg-\[\#141b2a\],
+html:not(.dark) .bg-\[\#141b2a\],
+html.light .bg-\[\#141d2c\],
+html:not(.dark) .bg-\[\#141d2c\],
+html.light .bg-\[\#141d2e\],
+html:not(.dark) .bg-\[\#141d2e\],
+html.light .bg-\[\#141e2e\],
+html:not(.dark) .bg-\[\#141e2e\],
+html.light .bg-\[\#101622\],
+html:not(.dark) .bg-\[\#101622\],
+html.light .bg-\[\#101726\],
+html:not(.dark) .bg-\[\#101726\],
+html.light .bg-\[\#111827\],
+html:not(.dark) .bg-\[\#111827\],
+html.light .bg-\[\#111927\],
+html:not(.dark) .bg-\[\#111927\] {
+  background-color: #FFFFFF !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* Opacity modifier surfaces in Light Mode (Drop zone, Box dimensions bar, overlays) */
+html.light .bg-\[\#101726\]\/60,
+html:not(.dark) .bg-\[\#101726\]\/60 {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+html.light .bg-\[\#131a29\]\/60,
+html:not(.dark) .bg-\[\#131a29\]\/60 {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+html.light .hover\:bg-\[\#121c2e\]:hover,
+html:not(.dark) .hover\:bg-\[\#121c2e\]:hover {
+  background-color: #F0FDF4 !important;
+  border-color: #10B981 !important;
+}
+
+/* Location & Section Badges (Fresh Mint/Emerald theme in light mode) */
+html.light .bg-\[\#102422\],
+html:not(.dark) .bg-\[\#102422\],
+html.light .bg-\[\#102a24\],
+html:not(.dark) .bg-\[\#102a24\],
+html.light .bg-\[\#0e221c\],
+html:not(.dark) .bg-\[\#0e221c\],
+html.light .bg-\[\#172e27\],
+html:not(.dark) .bg-\[\#172e27\],
+html.light .box-section-badge,
+html:not(.dark) .box-section-badge,
+html.light .box-joint-badge,
+html:not(.dark) .box-joint-badge,
+html.light .loc-chip-active,
+html:not(.dark) .loc-chip-active,
+html.light .product-code-tag,
+html:not(.dark) .product-code-tag {
+  background-color: #ECFDF5 !important;
+  border-color: #A7F3D0 !important;
+  color: #065F46 !important;
+}
+
+html.light .bg-\[\#102422\] button,
+html:not(.dark) .bg-\[\#102422\] button,
+html.light .box-section-badge button,
+html:not(.dark) .box-section-badge button,
+html.light .loc-chip-active button,
+html:not(.dark) .loc-chip-active button {
+  color: #065F46 !important;
+}
+
+/* Neutral Tags & Badges (Drawing No, S/No, neutral pills) */
+html.light .bg-\[\#0e1422\],
+html:not(.dark) .bg-\[\#0e1422\],
+html.light .box-dwg-badge,
+html:not(.dark) .box-dwg-badge,
+html.light .dwg-tag,
+html:not(.dark) .dwg-tag {
+  background-color: #F1F5F9 !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+/* Inactive / Completed location chips */
+html.light .bg-\[\#121927\]\/60,
+html:not(.dark) .bg-\[\#121927\]\/60,
+html.light .loc-chip-done,
+html:not(.dark) .loc-chip-done {
+  background-color: #F1F5F9 !important;
+  border-color: #E2E8F0 !important;
+  color: #94A3B8 !important;
+}
+
+/* Box Dimension Bar & Labels */
+html.light .box-dim-bar,
+html:not(.dark) .box-dim-bar {
+  background-color: #F8FAFC !important;
+  border-bottom-color: #E2E8F0 !important;
+}
+
+html.light .box-dim-label,
+html:not(.dark) .box-dim-label {
+  color: #475569 !important;
+  font-weight: 700 !important;
+}
+
+/* Dropzone styling in Light Mode */
+html.light .drawing-dropzone-box,
+html:not(.dark) .drawing-dropzone-box {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+html.light .drawing-dropzone-box:hover,
+html:not(.dark) .drawing-dropzone-box:hover {
+  background-color: #F0FDF4 !important;
+  border-color: #10B981 !important;
+}
+
+html.light .dropzone-icon-circle,
+html:not(.dark) .dropzone-icon-circle {
+  background-color: #ECFDF5 !important;
+  color: #059669 !important;
+}
+
+html.light .dropzone-title,
+html:not(.dark) .dropzone-title {
+  color: #0F172A !important;
+}
+
+html.light .dropzone-subtitle,
+html:not(.dark) .dropzone-subtitle {
+  color: #64748B !important;
+}
+
+/* Secondary surfaces, chips, inputs, stat boxes, sub-toolbars */
+html.light .bg-\[\#161f30\],
+html:not(.dark) .bg-\[\#161f30\],
+html.light .bg-\[\#162032\],
+html:not(.dark) .bg-\[\#162032\],
+html.light .bg-\[\#162235\],
+html:not(.dark) .bg-\[\#162235\],
+html.light .bg-\[\#162734\],
+html:not(.dark) .bg-\[\#162734\],
+html.light .bg-\[\#182234\],
+html:not(.dark) .bg-\[\#182234\],
+html.light .bg-\[\#182334\],
+html:not(.dark) .bg-\[\#182334\],
+html.light .bg-\[\#182638\],
+html:not(.dark) .bg-\[\#182638\],
+html.light .bg-\[\#192437\],
+html:not(.dark) .bg-\[\#192437\],
+html.light .bg-\[\#1a2436\],
+html:not(.dark) .bg-\[\#1a2436\],
+html.light .bg-\[\#1a2537\],
+html:not(.dark) .bg-\[\#1a2537\],
+html.light .bg-\[\#1b2536\],
+html:not(.dark) .bg-\[\#1b2536\],
+html.light .bg-\[\#1b2738\],
+html:not(.dark) .bg-\[\#1b2738\],
+html.light .bg-\[\#1c2637\],
+html:not(.dark) .bg-\[\#1c2637\],
+html.light .bg-\[\#1e293b\],
+html:not(.dark) .bg-\[\#1e293b\],
+html.light .bg-\[\#1e2a3c\],
+html:not(.dark) .bg-\[\#1e2a3c\],
+html.light .bg-\[\#202c42\],
+html:not(.dark) .bg-\[\#202c42\],
+html.light .bg-\[\#223046\],
+html:not(.dark) .bg-\[\#223046\],
+html.light .bg-\[\#2a384e\],
+html:not(.dark) .bg-\[\#2a384e\] {
+  background-color: #F1F5F9 !important;
+}
+
+/* Subtle light borders */
+html.light .border-\[\#1e293b\],
+html:not(.dark) .border-\[\#1e293b\],
+html.light .border-\[\#1e2a3c\],
+html:not(.dark) .border-\[\#1e2a3c\],
+html.light .border-\[\#1e2c40\],
+html:not(.dark) .border-\[\#1e2c40\],
+html.light .border-\[\#1f2b3e\],
+html:not(.dark) .border-\[\#1f2b3e\],
+html.light .border-\[\#222e42\],
+html:not(.dark) .border-\[\#222e42\],
+html.light .border-\[\#223046\],
+html:not(.dark) .border-\[\#223046\],
+html.light .border-\[\#233145\],
+html:not(.dark) .border-\[\#233145\],
+html.light .border-\[\#233247\],
+html:not(.dark) .border-\[\#233247\],
+html.light .border-\[\#24334a\],
+html:not(.dark) .border-\[\#24334a\],
+html.light .border-\[\#263348\],
+html:not(.dark) .border-\[\#263348\],
+html.light .border-\[\#26354b\],
+html:not(.dark) .border-\[\#26354b\],
+html.light .border-\[\#2a384e\],
+html:not(.dark) .border-\[\#2a384e\],
+html.light .border-\[\#2a3a54\],
+html:not(.dark) .border-\[\#2a3a54\],
+html.light .border-\[\#2b3a4f\],
+html:not(.dark) .border-\[\#2b3a4f\],
+html.light .border-\[\#2e3d55\],
+html:not(.dark) .border-\[\#2e3d55\],
+html.light .border-\[\#2e3e58\],
+html:not(.dark) .border-\[\#2e3e58\],
+html.light .border-\[\#31425e\],
+html:not(.dark) .border-\[\#31425e\],
+html.light .border-\[\#354865\],
+html:not(.dark) .border-\[\#354865\],
+html.light .border-\[\#384964\],
+html:not(.dark) .border-\[\#384964\] {
+  border-color: #E2E8F0 !important;
+}
+
+/* Light mode table headers */
+html.light thead,
+html:not(.dark) thead,
+html.light thead tr,
+html:not(.dark) thead tr {
+  background-color: #F8FAFC !important;
+  border-bottom: 2px solid #CBD5E1 !important;
+  color: #334155 !important;
+}
+
+html.light thead th,
+html:not(.dark) thead th {
+  background-color: #F8FAFC !important;
+  color: #334155 !important;
+  font-weight: 700 !important;
+  font-size: 0.75rem !important;
+}
+
+/* Inner table containers & dividers */
+html.light .divide-\[\#182333\],
+html:not(.dark) .divide-\[\#182333\] {
+  border-color: #E2E8F0 !important;
+}
+
+/* Light mode text hierarchy */
+html.light h1,
+html:not(.dark) h1,
+html.light h2,
+html:not(.dark) h2,
+html.light h3,
+html:not(.dark) h3,
+html.light h4,
+html:not(.dark) h4,
+html.light .font-extrabold.text-white,
+html:not(.dark) .font-extrabold.text-white {
+  color: #0F172A !important;
+}
+
+html.light .text-white:not(button):not(.btn):not(.bg-blue-600):not(.bg-blue-600 *):not(.bg-emerald-600):not(.bg-emerald-600 *):not(.bg-rose-600):not(.bg-rose-600 *),
+html:not(.dark) .text-white:not(button):not(.btn):not(.bg-blue-600):not(.bg-blue-600 *):not(.bg-emerald-600):not(.bg-emerald-600 *):not(.bg-rose-600):not(.bg-rose-600 *) {
+  color: #0F172A !important;
+}
+
+html.light .text-\[\#f1f5f9\],
+html:not(.dark) .text-\[\#f1f5f9\],
+html.light .text-slate-200,
+html:not(.dark) .text-slate-200 {
+  color: #1E293B !important;
+}
+
+html.light .text-slate-300,
+html:not(.dark) .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-400,
+html:not(.dark) .text-slate-400,
+html.light .text-slate-500,
+html:not(.dark) .text-slate-500 {
+  color: #64748B !important;
+}
+
+/* Text inputs, numeric inputs, textareas */
+html.light input:not([type="checkbox"]):not([type="radio"]),
+html:not(.dark) input:not([type="checkbox"]):not([type="radio"]),
+html.light textarea,
+html:not(.dark) textarea,
+html.light select,
+html:not(.dark) select {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+
+html.light input:not([type="checkbox"]):not([type="radio"]):focus,
+html:not(.dark) input:not([type="checkbox"]):not([type="radio"]):focus,
+html.light textarea:focus,
+html:not(.dark) textarea:focus {
+  border-color: #10B981 !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2) !important;
+}
+
+html.light input::placeholder,
+html:not(.dark) input::placeholder,
+html.light textarea::placeholder,
+html:not(.dark) textarea::placeholder {
+  color: #94A3B8 !important;
+}
+
+/* Hover styles in light mode */
+html.light .hover\:bg-\[\#223046\]:hover,
+html:not(.dark) .hover\:bg-\[\#223046\]:hover,
+html.light .hover\:bg-\[\#202c42\]:hover,
+html:not(.dark) .hover\:bg-\[\#202c42\]:hover {
+  background-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+html.light .hover\:bg-\[\#141d2c\]:hover,
+html:not(.dark) .hover\:bg-\[\#141d2c\]:hover {
+  background-color: #F8FAFC !important;
+}
+
+html.light .hover\:text-white:hover:not(button):not(.btn):not([class*="bg-emerald"]):not([class*="bg-blue"]):not([class*="bg-rose"]),
+html:not(.dark) .hover\:text-white:hover:not(button):not(.btn):not([class*="bg-emerald"]):not([class*="bg-blue"]):not([class*="bg-rose"]) {
+  color: #0F172A !important;
+}
+
+/* Status Badges, Chips, Accents */
+html.light .bg-emerald-950\/40,
+html:not(.dark) .bg-emerald-950\/40,
+html.light .bg-emerald-950\/50,
+html:not(.dark) .bg-emerald-950\/50,
+html.light .bg-emerald-950\/60,
+html:not(.dark) .bg-emerald-950\/60,
+html.light .bg-emerald-950\/70,
+html:not(.dark) .bg-emerald-950\/70,
+html.light .bg-emerald-950\/80,
+html:not(.dark) .bg-emerald-950\/80 {
+  background-color: #ECFDF5 !important;
+  border-color: #A7F3D0 !important;
+  color: #047857 !important;
+}
+
+html.light .text-emerald-400,
+html:not(.dark) .text-emerald-400,
+html.light .text-emerald-300,
+html:not(.dark) .text-emerald-300 {
+  color: #059669 !important;
+}
+
+html.light .bg-rose-950\/30,
+html:not(.dark) .bg-rose-950\/30,
+html.light .bg-rose-950\/40,
+html:not(.dark) .bg-rose-950\/40,
+html.light .bg-rose-950\/50,
+html:not(.dark) .bg-rose-950\/50 {
+  background-color: #FFF1F2 !important;
+  border-color: #FECDD3 !important;
+  color: #BE123C !important;
+}
+
+html.light .text-rose-300,
+html:not(.dark) .text-rose-300,
+html.light .text-rose-400,
+html:not(.dark) .text-rose-400 {
+  color: #E11D48 !important;
+}
+
+html.light .bg-amber-950\/40,
+html:not(.dark) .bg-amber-950\/40,
+html.light .bg-amber-950\/60,
+html:not(.dark) .bg-amber-950\/60,
+html.light .bg-amber-950\/70,
+html:not(.dark) .bg-amber-950\/70 {
+  background-color: #FFFBEB !important;
+  border-color: #FDE68A !important;
+  color: #B45309 !important;
+}
+
+/* Modals and Overlays in light mode */
+html.light .bg-\[\#06101e\]\/85,
+html:not(.dark) .bg-\[\#06101e\]\/85,
+html.light .bg-\[\#1A1A1A\]\/60,
+html:not(.dark) .bg-\[\#1A1A1A\]\/60 {
+  background-color: rgba(15, 23, 42, 0.45) !important;
+  backdrop-filter: blur(4px);
+}
+
+/* Table rows in light mode */
+html.light .bg-\[\#1b2b3d\],
+html:not(.dark) .bg-\[\#1b2b3d\] {
+  background-color: #F0FDF4 !important;
+}
+
+/* Scrollbars in light mode */
+html.light ::-webkit-scrollbar-thumb,
+html:not(.dark) ::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+}
+
+html.light ::-webkit-scrollbar-thumb:hover,
+html:not(.dark) ::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   BOX NUMBER VISIBILITY IN LIGHT MODE
+   ══════════════════════════════════════════════════════════════════ */
+html.light .box-name-btn,
+html:not(.dark) .box-name-btn,
+html.light button[title="Click to rename box"],
+html:not(.dark) button[title="Click to rename box"] {
+  color: #0F172A !important;
+  font-weight: 700 !important;
+}
+
+html.light .box-name-btn:hover,
+html:not(.dark) .box-name-btn:hover,
+html.light button[title="Click to rename box"]:hover,
+html:not(.dark) button[title="Click to rename box"]:hover {
+  color: #059669 !important;
+  background-color: #F1F5F9 !important;
+}
+
+html.light .box-name-input,
+html:not(.dark) .box-name-input {
+  color: #0F172A !important;
+  background-color: #FFFFFF !important;
+  border-color: #10B981 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HIGH-TACTILITY BUTTON INTERACTION SYSTEM (HOVER & ACTIVE CLICKS)
+   Ensures instantaneous color change and tactile press feel in light mode
+   ══════════════════════════════════════════════════════════════════ */
+
+/* Universal tactile micro-depression for all buttons on click */
+button,
+.btn {
+  transition: transform 0.08s cubic-bezier(0.4, 0, 0.2, 1),
+              background-color 0.12s ease,
+              border-color 0.12s ease,
+              box-shadow 0.12s ease,
+              color 0.12s ease;
+  user-select: none;
+}
+
+button:active:not(:disabled),
+.btn:active:not(:disabled) {
+  transform: scale(0.95) translateY(1px) !important;
+}
+
+/* 1. Pack buttons: +1 and All (Instant vivid green click flash) */
+html.light .btn-pack-unit,
+html:not(.dark) .btn-pack-unit,
+html.light .btn-pack-all,
+html:not(.dark) .btn-pack-all,
+html.light button[title*="Pack 1 unit"],
+html:not(.dark) button[title*="Pack 1 unit"],
+html.light button[title*="Pack all remaining"],
+html:not(.dark) button[title*="Pack all remaining"] {
+  background-color: #F8FAFC !important;
+  color: #1E293B !important;
+  border: 1px solid #CBD5E1 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+  font-weight: 700 !important;
+}
+
+html.light .btn-pack-unit:hover:not(:disabled),
+html:not(.dark) .btn-pack-unit:hover:not(:disabled),
+html.light .btn-pack-all:hover:not(:disabled),
+html:not(.dark) .btn-pack-all:hover:not(:disabled),
+html.light button[title*="Pack 1 unit"]:hover:not(:disabled),
+html:not(.dark) button[title*="Pack 1 unit"]:hover:not(:disabled),
+html.light button[title*="Pack all remaining"]:hover:not(:disabled),
+html:not(.dark) button[title*="Pack all remaining"]:hover:not(:disabled) {
+  background-color: #ECFDF5 !important;
+  color: #065F46 !important;
+  border-color: #10B981 !important;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2) !important;
+}
+
+html.light .btn-pack-unit:active:not(:disabled),
+html:not(.dark) .btn-pack-unit:active:not(:disabled),
+html.light .btn-pack-all:active:not(:disabled),
+html:not(.dark) .btn-pack-all:active:not(:disabled),
+html.light button[title*="Pack 1 unit"]:active:not(:disabled),
+html:not(.dark) button[title*="Pack 1 unit"]:active:not(:disabled),
+html.light button[title*="Pack all remaining"]:active:not(:disabled),
+html:not(.dark) button[title*="Pack all remaining"]:active:not(:disabled) {
+  background-color: #059669 !important;
+  color: #FFFFFF !important;
+  border-color: #047857 !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25) !important;
+  transform: scale(0.91) translateY(1px) !important;
+}
+
+/* 2. Primary Emerald Action Buttons (+ Add box, Manual drawing, Export Excel, Add Section) */
+html.light button.bg-emerald-600,
+html:not(.dark) button.bg-emerald-600,
+html.light .btn-add-box,
+html:not(.dark) .btn-add-box,
+html.light .btn-add-section,
+html:not(.dark) .btn-add-section {
+  color: #FFFFFF !important;
+}
+
+html.light button.bg-emerald-600:hover:not(:disabled),
+html:not(.dark) button.bg-emerald-600:hover:not(:disabled),
+html.light .btn-add-box:hover:not(:disabled),
+html:not(.dark) .btn-add-box:hover:not(:disabled),
+html.light .btn-add-section:hover:not(:disabled),
+html:not(.dark) .btn-add-section:hover:not(:disabled) {
+  background-color: #047857 !important;
+  color: #FFFFFF !important;
+  border-color: #065F46 !important;
+}
+
+html.light button.bg-emerald-600:active:not(:disabled),
+html:not(.dark) button.bg-emerald-600:active:not(:disabled),
+html.light .btn-add-box:active:not(:disabled),
+html:not(.dark) .btn-add-box:active:not(:disabled),
+html.light .btn-add-section:active:not(:disabled),
+html:not(.dark) .btn-add-section:active:not(:disabled) {
+  background-color: #064E3B !important;
+  color: #FFFFFF !important;
+  border-color: #022C22 !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.35) !important;
+  transform: scale(0.95) translateY(1px) !important;
+}
+
+/* 3. Secondary Toolbar & Header Buttons (Load sample, Undo/Redo, Copy, Theme toggle) */
+html.light header button,
+html:not(.dark) header button {
+  border-color: #CBD5E1 !important;
+}
+
+html.light header button:hover:not(:disabled),
+html:not(.dark) header button:hover:not(:disabled) {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+  border-color: #94A3B8 !important;
+}
+
+html.light header button:active:not(:disabled),
+html:not(.dark) header button:active:not(:disabled) {
+  background-color: #CBD5E1 !important;
+  color: #0F172A !important;
+  border-color: #64748B !important;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+  transform: scale(0.95) translateY(1px) !important;
+}
+
+/* 4. BoxCard Action Buttons (Target Selected, Mark complete, Delete) */
+html.light .btn-select-target,
+html:not(.dark) .btn-select-target {
+  font-weight: 600 !important;
+}
+
+html.light .btn-select-target:hover:not(:disabled),
+html:not(.dark) .btn-select-target:hover:not(:disabled) {
+  background-color: #E2E8F0 !important;
+  border-color: #94A3B8 !important;
+}
+
+html.light .btn-select-target:active:not(:disabled),
+html:not(.dark) .btn-select-target:active:not(:disabled) {
+  background-color: #CBD5E1 !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+  transform: scale(0.95) translateY(1px) !important;
+}
+
+html.light .btn-complete-box:hover:not(:disabled),
+html:not(.dark) .btn-complete-box:hover:not(:disabled) {
+  background-color: #ECFDF5 !important;
+  color: #065F46 !important;
+  border-color: #10B981 !important;
+}
+
+html.light .btn-complete-box:active:not(:disabled),
+html:not(.dark) .btn-complete-box:active:not(:disabled) {
+  background-color: #059669 !important;
+  color: #FFFFFF !important;
+  border-color: #047857 !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25) !important;
+  transform: scale(0.95) translateY(1px) !important;
+}
+
+/* 5. Stepper Quantity Buttons (-) and (+) */
+html.light button[title*="Unpack 1 unit"],
+html:not(.dark) button[title*="Unpack 1 unit"],
+html.light button[title*="Pack 1 more unit"],
+html:not(.dark) button[title*="Pack 1 more unit"] {
+  background-color: #F8FAFC !important;
+  color: #334155 !important;
+}
+
+html.light button[title*="Unpack 1 unit"]:hover,
+html:not(.dark) button[title*="Unpack 1 unit"]:hover,
+html.light button[title*="Pack 1 more unit"]:hover,
+html:not(.dark) button[title*="Pack 1 more unit"]:hover {
+  background-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+html.light button[title*="Unpack 1 unit"]:active,
+html:not(.dark) button[title*="Unpack 1 unit"]:active,
+html.light button[title*="Pack 1 more unit"]:active,
+html:not(.dark) button[title*="Pack 1 more unit"]:active {
+  background-color: #CBD5E1 !important;
+  color: #0F172A !important;
+  transform: scale(0.88) !important;
+}
+
+/* 6. Delete / Danger Buttons (Delete box, Clear all, Row delete) */
+html.light .btn-delete-box:hover,
+html:not(.dark) .btn-delete-box:hover,
+html.light button[title*="Delete"]:hover,
+html:not(.dark) button[title*="Delete"]:hover,
+html.light button[title*="Clear all"]:hover,
+html:not(.dark) button[title*="Clear all"]:hover {
+  background-color: #FFF1F2 !important;
+  color: #BE123C !important;
+  border-color: #FECDD3 !important;
+}
+
+html.light .btn-delete-box:active,
+html:not(.dark) .btn-delete-box:active,
+html.light button[title*="Delete"]:active,
+html:not(.dark) button[title*="Delete"]:active,
+html.light button[title*="Clear all"]:active,
+html:not(.dark) button[title*="Clear all"]:active {
+  background-color: #BE123C !important;
+  color: #FFFFFF !important;
+  border-color: #9F1239 !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+  transform: scale(0.94) translateY(1px) !important;
+}
+
+/* 7. Location Section Chips on Click */
+html.light .loc-chip-active:active:not(:disabled),
+html:not(.dark) .loc-chip-active:active:not(:disabled) {
+  background-color: #059669 !important;
+  color: #FFFFFF !important;
+  border-color: #047857 !important;
+  transform: scale(0.94) !important;
+}
+
+html.light .loc-chip-active:active:not(:disabled) button,
+html:not(.dark) .loc-chip-active:active:not(:disabled) button {
+  color: #FFFFFF !important;
+}

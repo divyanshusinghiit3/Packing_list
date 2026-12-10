@@ -1,0 +1,612 @@
+[
+  {
+    "profile": "Ara Cylinder 84 Surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Ara Cylinder 84 Suspended",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Round",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Round Trimless",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Square",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Adjustable Square Trimless",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Round",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Round Trimless",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Square",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara Medium 84 Fixed Square Trimless",
+    "connectorSizeMm": null,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "Ara small 59- Adjustable Round Trim",
+    "connectorSizeMm": null,
+    "pcsPerBox": 36
+  },
+  {
+    "profile": "Ara small 59 Fixed Round Trim",
+    "connectorSizeMm": null,
+    "pcsPerBox": 36
+  },
+  {
+    "profile": "ARCD",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "ARCR",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "BTP",
+    "connectorSizeMm": 75,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Carina Large 115 IP65",
+    "connectorSizeMm": null,
+    "pcsPerBox": 16
+  },
+  {
+    "profile": "Carina Small 86 IP65",
+    "connectorSizeMm": null,
+    "pcsPerBox": 36
+  },
+  {
+    "profile": "Clara Arch",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "Clara Oval",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "CML",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "Cosmo 100 Track Fixed",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Cosmo 100 Track Pendent",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "CP SYSTEM",
+    "connectorSizeMm": null,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "FB",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "FB ( WITH DROP DIFFUSER)",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "FBH",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 3
+  },
+  {
+    "profile": "FBH ( WITH DROP DIFFUSER)",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 3
+  },
+  {
+    "profile": "FBRT",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "HBEAM",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "Indus 155",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "KELLY",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LC6",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LCR6",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LCR6T",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Leo 99",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "Light Rod 100",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "Light Rod 80",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LP11",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LP9",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LP9 MONO",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPL1",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "LPL1C",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL1CID",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPL1H",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 9
+  },
+  {
+    "profile": "LPL1R",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "LPL1S",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPL1SASY",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 8
+  },
+  {
+    "profile": "LPL1WGI",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL1WGID",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL2",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL2.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL2.5( WITH DROP DIFFUSER)",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "LPL2.5AB",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPL2.5WW",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPL2ID",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "LPL3.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPL6",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLC",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLD2.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 3
+  },
+  {
+    "profile": "LPLDID2.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "LPLR",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLR1CT",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "LPLR1FT",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 6
+  },
+  {
+    "profile": "LPLR1GT",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLR1WWT",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLR3.5",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLR3.5OA",
+    "connectorSizeMm": 75,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLR6",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLR6T",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLRC",
+    "connectorSizeMm": 75,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLRCT",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLRT",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPLRT3.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "LPLRTGRID",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 2
+  },
+  {
+    "profile": "LPLRWWT",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLUU",
+    "connectorSizeMm": 75,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPLW2.5UU",
+    "connectorSizeMm": 75,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "LPMICRO-C",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 5
+  },
+  {
+    "profile": "LPMICRO-R",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 7
+  },
+  {
+    "profile": "LPMICRO-RT",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "LPMICRO-S",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 8
+  },
+  {
+    "profile": "LPR2",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 3
+  },
+  {
+    "profile": "LPR3",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "Lupus BeamSpot 114",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Lupus BeamSpot 228",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Lupus GlowLine 300",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Lupus GlowLine 600",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Lupus GlowLine 900",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "MICRO-HB",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 5
+  },
+  {
+    "profile": "Moonfull 107",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Moonfull 159",
+    "connectorSizeMm": null,
+    "pcsPerBox": 18
+  },
+  {
+    "profile": "MR (mooring)",
+    "connectorSizeMm": 50,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "MRR (mooring)",
+    "connectorSizeMm": 50,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Large 91 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": 20
+  },
+  {
+    "profile": "Nova Medium 62 Surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Medium 62 Suspended",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Medium 62 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Micro 35 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Micro 35 Track Pendent",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Micro 35 Twin Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Midi 55 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Midi 55 Twin Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Nova Mini 45 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Mini 45 Track Pendent",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Mini 45 Twin Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": 24
+  },
+  {
+    "profile": "Nova Small 50 Track",
+    "connectorSizeMm": null,
+    "pcsPerBox": 16
+  },
+  {
+    "profile": "Noventa 3.5",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "Orion 137 Surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Orion 196 Surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Orion 92 Surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Pavo 80 IP65",
+    "connectorSizeMm": null,
+    "pcsPerBox": 18
+  },
+  {
+    "profile": "PLNDI",
+    "connectorSizeMm": null,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "PLNI",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "Pyxis 110",
+    "connectorSizeMm": null,
+    "pcsPerBox": null
+  },
+  {
+    "profile": "RLP1/3D",
+    "connectorSizeMm": null,
+    "pcsPerBox": 9
+  },
+  {
+    "profile": "SL1.25",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "TIncan 114 Rod Suspended",
+    "connectorSizeMm": null,
+    "pcsPerBox": 9
+  },
+  {
+    "profile": "Tincan 114 surface",
+    "connectorSizeMm": null,
+    "pcsPerBox": 9
+  },
+  {
+    "profile": "Tincan 114 Suspended",
+    "connectorSizeMm": null,
+    "pcsPerBox": 9
+  },
+  {
+    "profile": "TPL",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 4
+  },
+  {
+    "profile": "TRAVA",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  },
+  {
+    "profile": "SPT60",
+    "connectorSizeMm": 75,
+    "pcsPerBox": 1
+  }
+]
